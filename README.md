@@ -5,7 +5,7 @@
 <p align="center">
 <img alt="" src="https://img.shields.io/badge/release-v0.0.1-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/build-pass-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.53.10-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v0.53.13-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/project-open-brightgreen" style="display: inline-block;" />
 </p>
 
@@ -106,8 +106,8 @@ a. 目标工程把依赖库作为源码引入
 b. 打开 .\entry\src\main\cangjie\cjpm.toml，添加依赖
 
 ```toml
-[dependencies]
-    videocompressor = {path = "../../../../videocompressor/src/main/cangjie", version = "1.0.0"}
+  [dependencies.videocompressor]
+    path = "../../../../thirdparty/videocompressor4cj/videocompressor/src/main/cangjie"
 ```
 
 #### 2. 使用videocompress压缩视频
@@ -169,9 +169,9 @@ class CompresstxtHigh {
 
 ## 约束与限制
 
-IDE : DevEco Studio NEXT Beta1(5.0.3.810)
+DevEco Studio: DevEco Studio 5.0.0 Release Build Version 5.0.3.906
 
-Plugins (SDK) : DevEco Studio NEXT Beta1-Cangjie Plugin(5.0.3.810)
+Cangjie support Plugin: DevEco Studio-Cangjie Plugin Beta2(5.0.3.906)
 
 
 ## 开源协议

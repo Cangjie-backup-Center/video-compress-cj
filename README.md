@@ -5,7 +5,7 @@
 <p align="center">
 <img alt="" src="https://img.shields.io/badge/release-v0.0.1-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/build-pass-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.53.17-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v0.53.18-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/project-open-brightgreen" style="display: inline-block;" />
 </p>
 
@@ -169,9 +169,9 @@ class CompresstxtHigh {
 
 ## 约束与限制
 
-IDE : DevEco Studio 5.0.1 Release (5.0.5.315)
+IDE : DevEco Studio 5.0.3 Beta1 (5.0.9.100)
 
-Plugins (SDK) : DevEco Studio-Cangjie Plugin Beta1(5.0.5.306.117)
+Plugins (SDK) : DevEco Studio-Cangjie Plugin (5.0.9.100)
 
 
 ## 开源协议
